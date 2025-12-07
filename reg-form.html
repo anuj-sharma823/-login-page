@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page - Dark Theme</title>
+
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background: linear-gradient(135deg, #a8f8ff, #ffadad); /* Dark gradient */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #fff;
+        }
+
+        .form-container {
+            background-color: #4d4d56;
+            width: 100%;
+            max-width: 400px;
+            padding: 35px 40px;
+            border-radius: 15px;
+            box-shadow: 0 6px 18px rgba(224, 170, 255, 0.6);
+            border: 1px solid #333;
+        }
+
+        .form-container h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 28px;
+            color: #ffffff;
+        }
+
+        label {
+            font-size: 15px;
+            font-weight: 600;
+            color: #dcdcdc;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            margin-bottom: 18px;
+            border-radius: 8px;
+            border: 1px solid #555;
+            background-color: #a891c7;
+            color: white;
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #6c63ff;
+            box-shadow: 0 0 6px #6c63ff;
+        }
+
+        button {
+            width: 100%;
+            background-color: #6c63ff;
+            color: white;
+            font-size: 18px;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #554fd6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h1>Login</h1>
+
+        <form action="login.php" method="post">
+
+            <label>Email Address:</label>
+            <input type="email" name="email" required>
+
+            <label>Password:</label>
+            <input type="password" name="password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
